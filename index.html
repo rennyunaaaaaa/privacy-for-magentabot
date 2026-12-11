@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot privacy policy</title>
+<meta name="claude:search" content="Privacy policy for two Discord bots, the Secret Santa bot Magenta and the idol survival game Produce Discord 101. A plain legal document listing exactly what each bot stores, who can see it, how long it's kept and how to have it deleted, with a side-by-side summary table.">
+<meta name="description" content="What the Secret Santa bot (Magenta) and Produce Discord 101 store about you, who sees it, and how to have it deleted.">
+<meta property="og:title" content="Privacy policy">
+<meta property="og:description" content="What the Secret Santa bot (Magenta) and Produce Discord 101 store, who sees it, and how to have it deleted.">
+<meta property="og:url" content="https://rennyunaaaaaa.github.io/privacy-policy/">
+<meta name="theme-color" content="#a3102a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<style>
+/* VOICE work: a legal page people skim for the part that affects them
+   IDEA a printed policy sheet: what's stored up front, numbered clauses, one column
+   PICTURE the two-bot summary table at the top, one column per bot
+   COLOUR white, ink, cranberry for Secret Santa and links, pink for Produce Discord 101
+   TYPE Inter throughout
+   LAYOUT one 760px column on every screen; tables scroll sideways on a phone */
+:root{color-scheme:light;--bg:#fff;--ink:#1d1a1f;--soft:#5f5763;--line:#e6e1e8;--panel:#f8f6f9;--red:#b3122e;--pink:#c2185b;--rose:#fde8ec;--pinkbg:#fce4f0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+.top{background:#a3102a;color:#fff}
+.top .in{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.top b{font-size:17px}
+.top a{color:#fff;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:40px 16px 56px}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px}
+.meta{color:var(--soft);margin:0 0 24px}
+h2{font-size:22px;line-height:1.3;margin:44px 0 10px;padding-top:14px;border-top:1px solid var(--line);scroll-margin-top:16px}
+h3{font-size:17px;margin:22px 0 6px}
+p{margin:0 0 14px}
+ul{padding-left:22px;margin:0 0 14px}
+li{margin:4px 0}
+a{color:var(--red);text-underline-offset:3px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:0 5px}
+.bots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.bot{border:1px solid var(--line);border-top:5px solid var(--red);border-radius:12px;padding:16px 18px}
+.bot.pd{border-top-color:var(--pink)}
+.bot b{display:block;font-size:18px}
+.bot span{display:block;color:var(--soft);font-size:15px;margin:2px 0 8px}
+.bot a{font-size:15px;font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13.5px;font-weight:800;color:var(--soft);border-bottom-width:2px}
+th.ss{color:var(--red)}
+th.pd{color:var(--pink)}
+.toc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:0 0 8px}
+.toc ol{margin:0;padding-left:22px;columns:2;column-gap:28px}
+.toc li{margin:2px 0;break-inside:avoid}
+.key{border-left:4px solid var(--red);background:var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 20px}
+.key p:last-child{margin:0}
+footer{max-width:760px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:600px){.bots{grid-template-columns:minmax(0,1fr)}.toc ol{columns:1}table{font-size:14px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><b>Bot privacy policy</b><a href="https://rennyunaaaaaa.github.io/terms-and-condition/">Terms of service</a></div></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Effective 11 December 2026</p>
+
+<div class="bots">
+  <div class="bot"><b>Secret Santa bot</b><span>Appears in Discord as Magenta. Runs a Secret Santa: sign-ups, a random draw, wishlists and point-limited gifts.</span><a href="https://rennyunaaaaaa.github.io/secretsanta-docs/">Documentation</a></div>
+  <div class="bot pd"><b>Produce Discord 101</b><span>An idol survival battle royale game. Players join a season and the bot plays it out at random.</span><a href="https://rennyunaaaaaa.github.io/produce-discord-101-docs/">Documentation</a></div>
+</div>
+
+<div class="key"><p><b>The short version:</b> both bots store only what they need to run their games. Neither reads your chat messages, sees your email or IP address, or sells or shares anything. You can ask for your data to be deleted at any time.</p></div>
+
+<h3>At a glance</h3>
+<div class="tbl"><table>
+  <thead><tr><th></th><th class="ss">Secret Santa bot</th><th class="pd">Produce Discord 101</th></tr></thead>
+  <tbody>
+    <tr><td><b>Stores</b></td><td>Your user ID, display name, pairing, wishlist, gift and notes</td><td>Your user ID, @username, career stats and season results</td></tr>
+    <tr><td><b>Kept until</b></td><td>The organizer ends the event</td><td>You ask for it to be deleted</td></tr>
+    <tr><td><b>Who can see it</b></td><td>You, the organizers, and your Santa or giftee where the game needs it</td><td>You, and the channel where results are posted</td></tr>
+    <tr><td><b>Reads chat messages</b></td><td>No</td><td>No</td></tr>
+    <tr><td><b>Sold or shared</b></td><td>Never</td><td>Never</td></tr>
+  </tbody>
+</table></div>
+
+<nav class="toc" aria-label="Contents"><ol>
+  <li><a href="#who">Who we are</a></li>
+  <li><a href="#santa">Secret Santa bot data</a></li>
+  <li><a href="#produce">Produce Discord 101 data</a></li>
+  <li><a href="#not">What we don't collect</a></li>
+  <li><a href="#use">How data is used</a></li>
+  <li><a href="#storage">Storage and sharing</a></li>
+  <li><a href="#retention">How long it's kept</a></li>
+  <li><a href="#choices">Your choices and rights</a></li>
+  <li><a href="#children">Children</a></li>
+  <li><a href="#changes">Changes and contact</a></li>
+</ol></nav>
+
+<h2 id="who">1. Who we are</h2>
+<p>Both bots are run by <a href="https://github.com/rennyunaaaaaa">@rennyunaaaaaa</a> ("we", "us"). This policy explains what each bot stores when you use it, and what you can do about it. It works alongside the <a href="https://rennyunaaaaaa.github.io/terms-and-condition/">terms of service</a>. Discord also processes your data under its own <a href="https://discord.com/privacy">privacy policy</a>.</p>
+
+<h2 id="santa">2. Secret Santa bot data</h2>
+<p>The bot stores the following for each server's event, and only once someone uses it:</p>
+<div class="tbl"><table>
+  <thead><tr><th>Data</th><th>Why</th><th>Who can see it</th></tr></thead>
+  <tbody>
+    <tr><td>Server ID, exchange date or details, and the event's stage</td><td>To run one event per server</td><td>Anyone in the server, through <code>/santa status</code></td></tr>
+    <tr><td>Organizer and co-organizer user IDs</td><td>To check who may run organizer commands</td><td>Anyone in the server</td></tr>
+    <tr><td>Your user ID and server display name</td><td>To list players and show names</td><td>Anyone in the server</td></tr>
+    <tr><td>Who you're buying for, and whether you've drawn</td><td>To run the draw</td><td>You and the organizers, plus everyone if organizers run <code>reveal</code></td></tr>
+    <tr><td>Exclusions (pairs who can't draw each other)</td><td>To respect them in the draw</td><td>Organizers only</td></tr>
+    <tr><td>Your wishlist items and note</td><td>So your Santa can choose your gift</td><td>You, your Santa, and the organizers</td></tr>
+    <tr><td>Your gift picks, gift note, and its review status, including any reason it was sent back</td><td>For review and delivery</td><td>You and the organizers, then your giftee once it's delivered</td></tr>
+  </tbody>
+</table></div>
+<p><b>Anonymous messages</b> sent with <code>message-giftee</code> and <code>message-santa</code> are passed straight to the other person's DMs and are <b>not stored</b>.</p>
+
+<h2 id="produce">3. Produce Discord 101 data</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Data</th><th>Why</th><th>Who can see it</th></tr></thead>
+  <tbody>
+    <tr><td>Your user ID and Discord @username</td><td>Your trainee competes under your @username</td><td>Everyone in the channel where you play</td></tr>
+    <tr><td>Career stats: seasons played, wins, streaks, best placement, finales, challenge wins, lip syncs, and when you first and last played</td><td>For <code>/produce me</code></td><td>You, by DM</td></tr>
+    <tr><td>Season results: server and channel IDs, end time, cast size, winner, and each player's placement, style and track record</td><td>To build career stats</td><td>The results are posted publicly in the channel when the season ends</td></tr>
+  </tbody>
+</table></div>
+<p>Seasons in progress are kept in memory only. Only seasons that reach a winner are saved; cancelled ones aren't.</p>
+
+<h2 id="not">4. What we don't collect</h2>
+<ul>
+  <li>The content of your normal chat messages. Neither bot asks Discord for message content access.</li>
+  <li>Server member lists, presence or activity. Neither bot uses Discord's privileged intents.</li>
+  <li>Your email address, phone number, IP address, location, or payment details.</li>
+  <li>Analytics, tracking or advertising data of any kind.</li>
+</ul>
+
+<h2 id="use">5. How data is used</h2>
+<p>Only to run the games: pairing players, passing wishlists and gifts to the right people, checking permissions, posting results, and showing stats. We don't use it for advertising, profiling, or training AI models.</p>
+
+<h2 id="storage">6. Storage and sharing</h2>
+<p>Each bot keeps its data in a database file on the computer or server that runs it. We don't sell, rent or share it with anyone. The only other party involved is Discord, which carries the messages and DMs the bots send.</p>
+<p>Produce Discord 101 can also be run by others with access to its code. A self-hosted copy is the responsibility of whoever runs it, and this policy only covers the copies we run.</p>
+
+<h2 id="retention">7. How long it's kept</h2>
+<ul>
+  <li><b>Secret Santa bot:</b> everything about an event is deleted when an organizer runs <code>/santa host end</code>. If you leave during sign-ups, or an organizer removes you, your entry and any exclusions involving you are deleted straight away.</li>
+  <li><b>Produce Discord 101:</b> career stats and season results are kept so your stats keep growing, until you ask us to delete them.</li>
+  <li>If a bot shuts down for good, its data is deleted.</li>
+</ul>
+
+<h2 id="choices">8. Your choices and rights</h2>
+<ul>
+  <li><b>See your data.</b> Use <code>/santa my-wishlist</code> or <code>/santa status</code>, or <code>/produce me</code> for your career stats.</li>
+  <li><b>Leave.</b> Use <code>/santa leave</code> during sign-ups, or ask the organizers. For Produce Discord 101, just don't join a season.</li>
+  <li><b>Correct or delete.</b> Contact us to have your data corrected, exported, or deleted from either bot. We'll do it within 30 days. Deleting Secret Santa data during an event removes you from that event.</li>
+</ul>
+<p>Depending on where you live, laws such as the GDPR may give you more rights, including objecting to how your data is used or complaining to your data protection authority.</p>
+
+<h2 id="children">9. Children</h2>
+<p>The bots are for people old enough to use Discord under its terms. We don't knowingly store data about anyone younger. If you think we have, contact us and we'll delete it.</p>
+
+<h2 id="changes">10. Changes and contact</h2>
+<p>We'll update this page if what the bots store changes, and change the effective date above.</p>
+<p>For questions or data requests, contact <a href="https://github.com/rennyunaaaaaa">@rennyunaaaaaa on GitHub</a>.</p>
+</main>
+<footer>Covers the Secret Santa bot (Magenta) and Produce Discord 101. See also the <a href="https://rennyunaaaaaa.github.io/terms-and-condition/">terms of service</a>.</footer>
+</body>
+</html>
